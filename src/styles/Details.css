@@ -1,0 +1,78 @@
+.detailPage {
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.detailCard {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 12px;
+  padding: 28px 22px;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.detailCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.detailName {
+  text-transform: capitalize;
+  margin-bottom: 14px;
+}
+
+.detailImage {
+  width: 180px;
+  height: 180px;
+  image-rendering: pixelated;
+  margin-bottom: 18px;
+}
+
+.detailSectionTitle {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.detailAbilities {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detailAbilityItem {
+  font-size: 12px;
+  text-transform: lowercase;
+  padding: 6px 10px;
+  margin: 6px 0;
+  border-radius: 8px;
+  background: #f5f6fa;
+}
+
+.detailStatus {
+  padding: 40px;
+  text-align: center;
+}
+
+.detailStatus.error {
+  color: #b00020;
+}
+
+.backButton {
+  margin-bottom: 20px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.backButton:hover {
+  background: #333;
+}

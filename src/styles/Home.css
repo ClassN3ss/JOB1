@@ -1,0 +1,56 @@
+.page {
+  padding: 20px;
+}
+
+.page h1 {
+  margin-bottom: 20px;
+}
+
+.genselect {
+  margin-bottom: 15px;
+}
+
+@media (max-width: 1400px) {
+  .grid-16 {
+    grid-template-columns: repeat(12, 1fr);
+  }
+}
+
+@media (max-width: 1100px) {
+  .grid-16 {
+    grid-template-columns: repeat(8, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .grid-16 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid-16 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.grid-16 {
+  display: grid;
+  grid-template-columns: repeat(16, 1fr); /* 16 ตัวต่อแถว */
+  gap: 12px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #111;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #333;
+}

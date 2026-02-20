@@ -1,0 +1,45 @@
+
+.card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 12px 8px;
+  text-align: center;
+  border: 1px solid #e3e3e3;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.cardName {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+
+.sprite {
+  width: 60px;
+  height: 60px;
+  image-rendering: pixelated;
+  margin-bottom: 8px;
+}
+
+.abilitiesTitle {
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.abilitiesList {
+  font-size: 10px;
+  text-transform: lowercase;
+  line-height: 1.4;
+}
+
+.abilityItem {
+  margin-bottom: 3px;
+}
